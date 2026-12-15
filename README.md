@@ -72,6 +72,7 @@ ORAYEN is an emerging Sri Lankan technology and digital solutions initiative foc
 ### Backend & Database
 
 - PHP
+- Supabase
 - Node.js
 - MySQL
 - Microsoft SQL Server
