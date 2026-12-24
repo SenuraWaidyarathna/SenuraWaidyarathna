@@ -209,7 +209,7 @@ SLIIT City Uni
 - [x] Establish a collaborative technology initiative
 - [x] Develop and deploy modern web applications
 - [x] Work with modern frontend frameworks
-- [ ] Develop advanced full-stack applications
+- [x] Develop advanced full-stack applications
 - [ ] Secure a software engineering internship
 - [ ] Contribute to meaningful open-source projects
 - [ ] Continue growing as a software engineer
