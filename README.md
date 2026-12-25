@@ -10,7 +10,7 @@ I like following a small interaction through the whole application. If a shopper
 
 | Project | What I worked on | Explore |
 | --- | --- | --- |
-| **AutoParts Hub** · personal coursework | A multi-page parts catalogue and a shopping cart that remembers selections in the browser. | [Source and setup](https://github.com/SenuraWaidyarathna/Autoparts-hub) |
+| **AutoParts Hub** · personal coursework | A searchable catalogue of 51 parts. Separate product IDs keep same-name items distinct in the cart. | [Live demo](https://senurawaidyarathna.github.io/Autoparts-hub/) · [Source](https://github.com/SenuraWaidyarathna/Autoparts-hub) |
 | **Bakery storefront** · ORAYEN concept | Connected a React storefront to Sanity so the menu can change without a code release. | [Catalogue design](https://github.com/SenuraWaidyarathna/SenuraWaidyarathna/blob/main/case-studies.md#a-bakery-menu-that-the-owner-can-change) |
 | **ORAYEN website** · team project | Worked on responsive pages, database integration and deployment. A blank preview taught me to check how the browser loads each asset. | [Release notes](https://github.com/SenuraWaidyarathna/SenuraWaidyarathna/blob/main/case-studies.md#a-release-that-looked-successful-but-showed-a-blank-page) |
 
